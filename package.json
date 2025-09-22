@@ -1,0 +1,30 @@
+{
+    "name": "@gddl/testing",
+    "version": "1.0.0",
+    "description": "",
+    "main": "./lib/index.js",
+    "scripts": {
+        "build": "tsc"
+    },
+    "bin": "./lib/main.js",
+    "keywords": [],
+    "author": "Diversion (diversensato@gmail.com)",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@babel/code-frame": "^7.27.1",
+        "@types/babel__code-frame": "^7.0.6",
+        "@types/node": "^24.4.0",
+        "husky": "^9.1.7",
+        "lint-staged": "^16.1.6",
+        "prettier": "^3.6.2",
+        "typescript": "^5.9.2"
+    },
+    "dependencies": {
+        "chalk": "^5.6.2",
+        "commander": "^14.0.1",
+        "glob": "^11.0.3",
+        "slash": "^5.1.0"
+    }
+}
+
