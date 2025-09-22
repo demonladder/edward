@@ -9,7 +9,7 @@
     "bin": "./lib/main.js",
     "keywords": [],
     "author": "Diversion (diversensato@gmail.com)",
-    "license": "ISC",
+    "license": "MIT",
     "type": "module",
     "devDependencies": {
         "@babel/code-frame": "^7.27.1",
